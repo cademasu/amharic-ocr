@@ -1,0 +1,25 @@
+# Python and environment
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.env
+.env.*
+
+# Data and model weights
+data/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# Previous implementation
+archive/
+
+# LaTeX generated files
+*.aux
+*.log
+*.out
+
+# VS Code local settings
+.vscode/

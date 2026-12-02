@@ -1,0 +1,147 @@
+\documentclass{article}
+
+% CS230 project report template, built on the official NeurIPS 2026 style file.
+% Keep the [final] option: it prints the author block and omits line numbers.
+% natbib is loaded by the style file; this makes citations numeric, e.g. [1, 2].
+% Remove the next line for author-year citations, e.g. (Vaswani et al., 2017).
+\PassOptionsToPackage{numbers,compress}{natbib}
+\usepackage[final]{neurips_2026}
+
+% to avoid loading the natbib package, add option nonatbib:
+%    \usepackage[final,nonatbib]{neurips_2026}
+
+\usepackage[utf8]{inputenc} % allow utf-8 input
+\usepackage[T1]{fontenc}    % use 8-bit T1 fonts
+\usepackage{hyperref}       % hyperlinks
+\usepackage{url}            % simple URL typesetting
+\usepackage{booktabs}       % professional-quality tables
+\usepackage{amsfonts}       % blackboard math symbols
+\usepackage{nicefrac}       % compact symbols for 1/2, etc.
+\usepackage{microtype}      % microtypography
+\usepackage{xcolor}         % colors
+\usepackage{graphicx}       % figures
+% Page limit for the main content, used in the text below. Update it here only.
+\newcommand{\pagelimit}{5}
+
+\title{Formatting instructions for CS230 project reports}
+
+% Use \And between authors to let LaTeX decide where to break the line, and
+% \AND to force a line break at that point.
+\author{%
+  First Author \\
+  \texttt{sunetid1@stanford.edu} \\
+  \And
+  Second Author \\
+  \texttt{sunetid2@stanford.edu} \\
+  %% examples of more authors
+  %% \And
+  %% Third Author \\
+  %% \texttt{email} \\
+  %% \AND
+  %% Fourth Author \\
+  %% \texttt{email} \\
+}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+The abstract should consist of \textbf{1 paragraph} describing the motivation for your paper and a high-level explanation of the methodology you used/results obtained.
+\end{abstract}
+
+\section{Introduction}
+Reports are limited to \pagelimit~pages, excluding references, contributions, the appendix, and the AI Disclosure section.
+
+A typical introduction often has the following paragraphs.
+\begin{itemize}
+    \item Explain the problem and why it is important (motivation).
+    \item Why existing methods are not sufficient for this problem, or why it is not well-addressed by existing techniques. Give some background if necessary.
+    \item The core insight or idea of your method, and how it may address this problem.
+    \item Highlight of your main results.
+\end{itemize}
+
+Be very explicit when describing the problem or your method: “The input to our algorithm is an {image, text prompt, audio clip, patient record, video, etc.}.
+We then use a {CNN, transformer, diffusion model, graph neural network, etc.} to output a predicted {label, caption, segmentation mask, next action, etc.}.”
+This is very important since different teams have different inputs/outputs spanning different application domains.
+Being explicit about this makes it easier for readers.
+If you are using your project for multiple classes, add a paragraph explaining which components of the project were used for each class.
+
+\section{Related work}
+You should find existing papers, group them into categories based on their approaches, and discuss their strengths and weaknesses, as well as how they are similar to and differ from your work.
+In your opinion, which approaches were clever/good?
+What is the state-of-the-art?
+Do most people perform the task by hand?
+Include previous attempts by others at your problem, previous technical methods, or previous learning algorithms.
+Cite papers with \verb+\cite+, e.g. ResNet \cite{he2016deep} or the Transformer \cite{vaswani2017attention}; the entries live in \texttt{references.bib}.
+
+\section{Dataset}
+Describe your dataset: where does it come from, and how many training/validation/test examples do you have?
+Include a citation for the dataset and note its license if it has one.
+Describe any preprocessing you did, such as resizing or normalizing images, tokenizing text, resampling audio, or discretizing time series, and any data augmentation.
+If you build on pretrained encoders or embeddings, say which ones and what they are trained on.
+Depending on available space, show a few examples from your dataset (e.g. include an image, a text sample, or a waveform).
+
+\section{Methods}
+Describe your learning algorithms, proposed algorithm(s), or theoretical proof(s).
+Make sure to include relevant mathematical notation.
+For example, you should include the loss function, the optimizer, e.g. Adam \cite{kingma2015adam}, etc.
+For each algorithm, explain how it works.
+Again, we are looking for your understanding of how these deep learning algorithms work.
+Additionally, if you are using a niche or cutting-edge algorithm (anything else not covered in the class), you may want to explain your algorithm.
+
+\section{Experiments and Results}
+Describe your experimental setup, including baselines, key implementation details, hyperparameter choices, and primary evaluation metrics.
+Compare methods on the same held-out data and specify the evaluation split.
+
+Present your main results, both quantitative and qualitative, using tables, plots, and/or visualizations.
+Discuss each figure and table in the text, and ensure labels and legends are readable.
+
+Analyze your results: how does your method compare with the baselines, where does it succeed or fail, and why?
+Discuss unexpected findings, any signs of overfitting or underfitting, and limitations that affect your conclusions.
+
+\section{Conclusion, Future Work and Code}
+Summarize your report and reiterate key points.
+Which algorithms were the highest-performing?
+Why do you think that some algorithms worked better than others?
+For future work, if you had more time, more team members, or more computational resources, what would you explore?
+
+Code is available at: \{github link\}.
+
+\section{Contributions}
+The contributions section does not count toward the page limit.
+This section should describe what each team member worked on and contributed to the project.
+If you did this work in collaboration with someone outside the team, or if someone else (such as another professor) advised you on this work, acknowledge their contributions here as well.
+
+
+\section{AI Disclosure}
+This section does not count toward the page limit.
+If you use AI tools, include a brief AI Disclosure section at the end of your report.
+List the tool(s) used and briefly describe how they were used.
+
+\paragraph{Permitted uses.}
+AI tools may be used for coding and debugging; literature search and research assistance; brainstorming and outlining; improving grammar, clarity, organization, and style; and technical explanations and troubleshooting.
+
+\paragraph{Original work.}
+AI tools should assist rather than replace your authorship.
+They must not be used to generate the report in its entirety.
+The core analysis, interpretation of results, and conclusions must reflect your team's own work and understanding.
+
+\section*{References}
+% The list below is generated by BibTeX from references.bib; run
+% "latexmk -pdf main.tex" (or pdflatex, bibtex, pdflatex, pdflatex).
+\renewcommand{\bibsection}{}   % the "References" heading is already typeset above
+\medskip
+{\small
+\bibliographystyle{plainnat}
+\bibliography{references}
+}
+
+\appendix
+\section{Appendix}
+\label{sec:appendix}
+Optional.
+Extended proofs, additional figures, and full hyperparameter tables go here.
+The appendix does not count toward the page limit, but graders are not required to read it.
+
+\end{document}
