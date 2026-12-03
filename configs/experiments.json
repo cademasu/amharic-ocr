@@ -1,0 +1,9 @@
+{
+  "dataset_revision": "4734c75d8c73ddfb2e2227361c8cf6ea930cdda3",
+  "training_args": ["--device", "cuda", "--epochs", "10", "--seed", "42", "--batch-size", "16", "--workers", "2", "--lr", "0.001"],
+  "experiments": {
+    "baseline": ["--name", "m3-baseline"],
+    "vowel_order": ["--name", "m4-vowel-order", "--order-weight", "0.2"],
+    "attention": ["--name", "m4c-attention", "--attention-weight", "0.2"]
+  }
+}

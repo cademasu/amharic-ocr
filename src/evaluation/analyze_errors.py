@@ -12,10 +12,10 @@ from rapidfuzz.distance import Levenshtein
 import torch
 from torch.utils.data import DataLoader
 
-from .ctc import greedy_decode
-from .data import FidelLines, collate_lines, read_labels, writer_split
-from .model import CRNN
-from .vowel_order import fidel_family
+from ..ctc import greedy_decode
+from ..data import FidelLines, collate_lines, read_labels, writer_split
+from ..model import CRNN
+from ..vowel_order import fidel_family
 
 
 def validation_predictions(data, checkpoint):
@@ -152,6 +152,8 @@ def main():
         rapidfuzz_version=rapidfuzz.__version__,
         saved_cuda_cer=saved["cer"], saved_cuda_wer=saved["wer"],
     )
+    args.output.parent.mkdir(parents=True, exist_ok=True)
+    args.predictions.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     with args.predictions.open("w", encoding="utf-8") as stream:
         for line, prediction in zip(validation, predictions, strict=True):

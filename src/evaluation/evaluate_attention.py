@@ -9,9 +9,9 @@ import time
 import torch
 from torch.utils.data import DataLoader
 
-from .attention import AttentionCRNN
-from .ctc import greedy_decode
-from .data import FidelLines, collate_lines, read_labels, writer_split
+from ..attention import AttentionCRNN
+from ..ctc import greedy_decode
+from ..data import FidelLines, collate_lines, read_labels, writer_split
 from .decode_experiment import evaluate
 
 
@@ -83,6 +83,7 @@ def main():
         "evaluation_device": args.device, "evaluation_seconds": round(time.monotonic() - started, 2),
         "metrics": metrics,
     }
+    args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(result, indent=2) + "\n")
     for label, values in metrics.items():
         print(f"{label:24} CER {values['cer']:.2%}  WER {values['wer']:.2%}")

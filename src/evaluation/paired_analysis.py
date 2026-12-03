@@ -14,7 +14,7 @@ from PIL import Image
 from rapidfuzz.distance import Levenshtein
 
 from .analyze_errors import fidel_family
-from .data import FidelLines, read_labels
+from ..data import FidelLines, read_labels
 from .final_figures import BLUE, GREY, save
 
 DRAWS = 10000

@@ -21,17 +21,7 @@ checkpoints/
 *.pth
 *.ckpt
 *.safetensors
-results/amharic-ocr-m4c/
-results/m2-overfit.json
-results/final/qualitative-selection.json
-
-# Local experiment previews and alternate notebook exports
-results/m3-cpu-pilot.*
-results/m3-baseline.png
-results/m4c-attention.png
-results/final/*.png
-notebooks/m4c_attention_colab.ipynb
-notebooks/amharic-ocr-m4c-source.zip
+/results/
 
 # Previous implementation
 archive/

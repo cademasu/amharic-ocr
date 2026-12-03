@@ -73,7 +73,7 @@ def run_epoch(model, loader, device, optimizer=None, order_ids=None, order_weigh
             nonblank_lines=sum(bool(text) for text in predictions),
         )
         if order_ids is not None:
-            from .analyze_errors import summarize
+            from .evaluation.analyze_errors import summarize
 
             analysis = summarize(reference, predictions)
             edits = analysis["character_edits"]

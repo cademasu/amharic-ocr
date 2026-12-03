@@ -18,9 +18,9 @@ from rapidfuzz.distance import Levenshtein
 import torch
 from torch.utils.data import DataLoader
 
-from .ctc import prefix_search
-from .data import FidelLines, collate_lines, read_labels, writer_split
-from .model import CRNN
+from ..ctc import prefix_search
+from ..data import FidelLines, collate_lines, read_labels, writer_split
+from ..model import CRNN
 
 BEAM = 6
 TOKEN_LIMIT = 6
@@ -272,6 +272,7 @@ def main():
         "tuning": tuning_scores, "chosen": chosen, "metrics": metrics,
         "elapsed_seconds": round(time.monotonic() - started, 2),
     }
+    Path("results").mkdir(exist_ok=True)
     Path("results/m4b-decoding.json").write_text(json.dumps(result, indent=2) + "\n")
     with (args.data / "m4b-predictions.jsonl").open("w", encoding="utf-8") as stream:
         for i, decoded in zip(assess, predictions, strict=True):

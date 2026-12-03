@@ -13,7 +13,7 @@ from matplotlib.patches import FancyBboxPatch
 from PIL import Image
 from rapidfuzz.distance import Levenshtein
 
-from .data import FidelLines, read_labels
+from ..data import FidelLines, read_labels
 
 
 BLUE, ORANGE, GREEN, GREY = "#174a7e", "#a94b1d", "#22725a", "#435465"

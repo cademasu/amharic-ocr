@@ -11,7 +11,7 @@ import time
 import torch
 
 from .analyze_errors import summarize
-from .data import read_labels, writer_split
+from ..data import read_labels, writer_split
 from .decode_experiment import (
     BEAM, LOG_GAP, TOKEN_LIMIT, CharacterTrigram, decode_line, emissions,
     evaluate, initialize_worker, transcript_overlap,
@@ -96,6 +96,7 @@ def main():
         "metrics": metrics, "torch": str(torch.__version__), "device": "cpu",
         "seconds": round(time.monotonic() - started, 2),
     }
+    Path("results").mkdir(exist_ok=True)
     Path("results/m5-test.json").write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n")
     with (args.data / "m5-test-predictions.jsonl").open("w", encoding="utf-8") as file:
         for line, decoded in zip(test, predictions, strict=True):
