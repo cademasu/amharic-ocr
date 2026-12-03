@@ -1,0 +1,118 @@
+{
+  "m3_greedy": {
+    "cer": 0.38548943864551655,
+    "wer": 0.8423918375355636,
+    "character_deletions": 39859,
+    "nonspace_deletions": 35266,
+    "word_insertions": 806,
+    "boundaries": {
+      "missing": 7091,
+      "extra": 1760,
+      "space_deletions": 4593,
+      "space_insertions": 687
+    },
+    "word_familiarity": {
+      "familiar": {
+        "reference_words": 49623,
+        "replace": 34848,
+        "delete": 5267,
+        "reference_word_error_rate": 0.8083953005662696
+      },
+      "unfamiliar": {
+        "reference_words": 11535,
+        "replace": 9511,
+        "delete": 1087,
+        "reference_word_error_rate": 0.91876896402254
+      }
+    }
+  },
+  "m4b_lm_beam": {
+    "cer": 0.3364462617462535,
+    "wer": 0.6834101834592368,
+    "character_deletions": 35805,
+    "nonspace_deletions": 32698,
+    "word_insertions": 1583,
+    "boundaries": {
+      "missing": 4886,
+      "extra": 2469,
+      "space_deletions": 3107,
+      "space_insertions": 895
+    },
+    "word_familiarity": {
+      "familiar": {
+        "reference_words": 49623,
+        "replace": 26818,
+        "delete": 3346,
+        "reference_word_error_rate": 0.6078632892005723
+      },
+      "unfamiliar": {
+        "reference_words": 11535,
+        "replace": 9395,
+        "delete": 654,
+        "reference_word_error_rate": 0.8711746857390551
+      }
+    }
+  },
+  "m4c_ctc_greedy": {
+    "cer": 0.38276691049560285,
+    "wer": 0.8483599856110402,
+    "character_deletions": 38286,
+    "nonspace_deletions": 33422,
+    "word_insertions": 820,
+    "boundaries": {
+      "missing": 7331,
+      "extra": 1862,
+      "space_deletions": 4864,
+      "space_insertions": 750
+    },
+    "word_familiarity": {
+      "familiar": {
+        "reference_words": 49623,
+        "replace": 35037,
+        "delete": 5392,
+        "reference_word_error_rate": 0.814723011506761
+      },
+      "unfamiliar": {
+        "reference_words": 11535,
+        "replace": 9534,
+        "delete": 1101,
+        "reference_word_error_rate": 0.9219765929778934
+      }
+    }
+  },
+  "m4c_attention_greedy": {
+    "cer": 3.5865900934220982,
+    "wer": 2.3055691814644037,
+    "character_deletions": 9530,
+    "nonspace_deletions": 7552,
+    "word_insertions": 79846,
+    "boundaries": {
+      "missing": 2424,
+      "extra": 80015,
+      "space_deletions": 1978,
+      "space_insertions": 75548
+    },
+    "word_familiarity": {
+      "familiar": {
+        "reference_words": 49623,
+        "replace": 47781,
+        "delete": 1842,
+        "reference_word_error_rate": 1.0
+      },
+      "unfamiliar": {
+        "reference_words": 11535,
+        "replace": 11122,
+        "delete": 413,
+        "reference_word_error_rate": 1.0
+      }
+    }
+  },
+  "m4_order_greedy": {
+    "cer": 0.4339778362236651,
+    "wer": 0.8977729814578632
+  },
+  "cohort": {
+    "lines": 5334,
+    "writers": 66
+  }
+}

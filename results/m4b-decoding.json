@@ -1,0 +1,255 @@
+{
+  "checkpoint_sha256": "b513aa5452963db95e9c0aaa2174d7bfed2c591376809bd2fab125ba580df182",
+  "checkpoint_epoch": 10,
+  "dataset_revision": "4734c75",
+  "torch": "2.15.0",
+  "seed": 42,
+  "train_lines": 27572,
+  "unique_training_texts": 27546,
+  "training_word_types": 81140,
+  "calibration_writers": [
+    "130",
+    "133",
+    "151",
+    "159",
+    "161",
+    "174",
+    "242",
+    "243",
+    "260",
+    "272",
+    "289",
+    "394",
+    "525",
+    "553",
+    "81",
+    "9"
+  ],
+  "calibration_lines": 256,
+  "evaluation_writers": 66,
+  "evaluation_lines": 5334,
+  "evaluation_lines_with_seen_transcript": 10,
+  "transcript_overlap": {
+    "seen": {
+      "lines": 10,
+      "metrics": {
+        "greedy": {
+          "cer": 0.30952380952380953,
+          "wer": 0.5454545454545454
+        },
+        "beam": {
+          "cer": 0.30952380952380953,
+          "wer": 0.5454545454545454
+        },
+        "lm_beam": {
+          "cer": 0.38095238095238093,
+          "wer": 0.7272727272727273
+        },
+        "matched_bonus_beam": {
+          "cer": 0.9285714285714286,
+          "wer": 1.0
+        }
+      }
+    },
+    "unseen": {
+      "lines": 5324,
+      "metrics": {
+        "greedy": {
+          "cer": 0.3855003664810286,
+          "wer": 0.84244525487759
+        },
+        "beam": {
+          "cer": 0.38287677332292114,
+          "wer": 0.8390763242677483
+        },
+        "lm_beam": {
+          "cer": 0.3364398594356877,
+          "wer": 0.6834022928352985
+        },
+        "matched_bonus_beam": {
+          "cer": 0.3933368953919292,
+          "wer": 0.8920470341962811
+        }
+      }
+    }
+  },
+  "reference_characters": 292008,
+  "reference_words": 61158,
+  "reference_spaces": 55824,
+  "beam_width": 6,
+  "top_nonblank": 6,
+  "frame_log_gap": 7.0,
+  "tuning": [
+    {
+      "alpha": 0.0,
+      "bonus": 0.0,
+      "cer": 0.35654416505480335,
+      "wer": 0.8133839254915488
+    },
+    {
+      "alpha": 0.15,
+      "bonus": 0.0,
+      "cer": 0.3351242925711011,
+      "wer": 0.7343911693687478
+    },
+    {
+      "alpha": 0.15,
+      "bonus": 0.6,
+      "cer": 0.3158535711727201,
+      "wer": 0.7140393239047947
+    },
+    {
+      "alpha": 0.15,
+      "bonus": 1.2,
+      "cer": 0.30954939465577763,
+      "wer": 0.7188685753708175
+    },
+    {
+      "alpha": 0.3,
+      "bonus": 0.6,
+      "cer": 0.32043842682140555,
+      "wer": 0.6885132804415316
+    },
+    {
+      "alpha": 0.3,
+      "bonus": 1.2,
+      "cer": 0.3036034099863887,
+      "wer": 0.6709210072438772
+    },
+    {
+      "alpha": 0.3,
+      "bonus": 1.8,
+      "cer": 0.2978723404255319,
+      "wer": 0.6760952052431873
+    },
+    {
+      "alpha": 0.5,
+      "bonus": 1.2,
+      "cer": 0.3217279174725983,
+      "wer": 0.6723007933770265
+    },
+    {
+      "alpha": 0.5,
+      "bonus": 1.8,
+      "cer": 0.30646894476681713,
+      "wer": 0.6567781993790962
+    }
+  ],
+  "chosen": {
+    "alpha": 0.5,
+    "bonus": 1.8,
+    "cer": 0.30646894476681713,
+    "wer": 0.6567781993790962
+  },
+  "metrics": {
+    "greedy": {
+      "cer": 0.38548943864551655,
+      "wer": 0.8423918375355636,
+      "character_deletions": 39859,
+      "nonspace_deletions": 35266,
+      "word_insertions": 806,
+      "boundaries": {
+        "missing": 7091,
+        "extra": 1760,
+        "space_deletions": 4593,
+        "space_insertions": 687
+      },
+      "word_familiarity": {
+        "familiar": {
+          "reference_words": 49623,
+          "replace": 34848,
+          "delete": 5267,
+          "reference_word_error_rate": 0.8083953005662696
+        },
+        "unfamiliar": {
+          "reference_words": 11535,
+          "replace": 9511,
+          "delete": 1087,
+          "reference_word_error_rate": 0.91876896402254
+        }
+      }
+    },
+    "beam": {
+      "cer": 0.38286622284320976,
+      "wer": 0.8390235128683083,
+      "character_deletions": 38912,
+      "nonspace_deletions": 34562,
+      "word_insertions": 870,
+      "boundaries": {
+        "missing": 6758,
+        "extra": 1855,
+        "space_deletions": 4350,
+        "space_insertions": 734
+      },
+      "word_familiarity": {
+        "familiar": {
+          "reference_words": 49623,
+          "replace": 34851,
+          "delete": 5019,
+          "reference_word_error_rate": 0.8034580738770328
+        },
+        "unfamiliar": {
+          "reference_words": 11535,
+          "replace": 9560,
+          "delete": 1013,
+          "reference_word_error_rate": 0.9166016471608149
+        }
+      }
+    },
+    "lm_beam": {
+      "cer": 0.3364462617462535,
+      "wer": 0.6834101834592368,
+      "character_deletions": 35805,
+      "nonspace_deletions": 32698,
+      "word_insertions": 1583,
+      "boundaries": {
+        "missing": 4886,
+        "extra": 2469,
+        "space_deletions": 3107,
+        "space_insertions": 895
+      },
+      "word_familiarity": {
+        "familiar": {
+          "reference_words": 49623,
+          "replace": 26818,
+          "delete": 3346,
+          "reference_word_error_rate": 0.6078632892005723
+        },
+        "unfamiliar": {
+          "reference_words": 11535,
+          "replace": 9395,
+          "delete": 654,
+          "reference_word_error_rate": 0.8711746857390551
+        }
+      }
+    },
+    "matched_bonus_beam": {
+      "cer": 0.39341387907180625,
+      "wer": 0.8920664508322705,
+      "character_deletions": 14794,
+      "nonspace_deletions": 13008,
+      "word_insertions": 4703,
+      "boundaries": {
+        "missing": 3814,
+        "extra": 6763,
+        "space_deletions": 1786,
+        "space_insertions": 3865
+      },
+      "word_familiarity": {
+        "familiar": {
+          "reference_words": 49623,
+          "replace": 37046,
+          "delete": 2144,
+          "reference_word_error_rate": 0.7897547508211917
+        },
+        "unfamiliar": {
+          "reference_words": 11535,
+          "replace": 10264,
+          "delete": 400,
+          "reference_word_error_rate": 0.9244906805374946
+        }
+      }
+    }
+  },
+  "elapsed_seconds": 41.55
+}

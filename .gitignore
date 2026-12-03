@@ -5,6 +5,14 @@ __pycache__/
 .DS_Store
 .env
 .env.*
+.aws/
+.ssh/
+.kaggle/
+kaggle.json
+.netrc
+secrets.json
+*.pem
+*.key
 
 # Data and model weights
 data/
@@ -12,14 +20,34 @@ checkpoints/
 *.pt
 *.pth
 *.ckpt
+*.safetensors
+results/amharic-ocr-m4c/
+results/m2-overfit.json
+results/final/qualitative-selection.json
+
+# Local experiment previews and alternate notebook exports
+results/m3-cpu-pilot.*
+results/m3-baseline.png
+results/m4c-attention.png
+results/final/*.png
+notebooks/m4c_attention_colab.ipynb
+notebooks/amharic-ocr-m4c-source.zip
 
 # Previous implementation
 archive/
+
+# VS Code local settings
+.vscode/
+
+# Private project documents and AI instructions
+report/
+AGENTS.md
+PROGRESS.md
 
 # LaTeX generated files
 *.aux
 *.log
 *.out
-
-# VS Code local settings
-.vscode/
+*.fls
+*.fdb_latexmk
+*.synctex.gz

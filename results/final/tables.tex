@@ -1,0 +1,33 @@
+% Requires booktabs. Percentages use the same lines within each table.
+\begin{table}[t]
+\centering
+\caption{Official Fidel handwritten test set (6,035 lines, overlapping writers).}
+\label{tab:m5-test}
+\begin{tabular}{lrr}
+\toprule
+System & CER (\%) & WER (\%) \\
+\midrule
+M3 greedy & 40.43 & 85.83 \\
+M3 plain beam & 40.17 & 85.52 \\
+M3 beam + length bonus & 41.11 & 89.83 \\
+M3 + trigram (M4B) & 36.48 & 72.64 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Writer-disjoint validation comparison (5,334 lines from 66 writers).}
+\label{tab:m5-val}
+\begin{tabular}{lrr}
+\toprule
+System & CER (\%) & WER (\%) \\
+\midrule
+M3 greedy & 38.55 & 84.24 \\
+M4 vowel-order CTC & 43.40 & 89.78 \\
+M4B trigram + beam & 33.64 & 68.34 \\
+M4C hybrid CTC & 38.28 & 84.84 \\
+M4C attention readout & 358.66 & 230.56 \\
+\bottomrule
+\end{tabular}
+\end{table}

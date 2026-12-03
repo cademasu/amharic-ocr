@@ -1,0 +1,1 @@
+{"python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]", "torch": "2.11.0+cu130", "torchvision": "0.26.0+cu130", "cuda": "13.0", "gpu": "Tesla T4", "source_sha256": "06aab5a58552363e6cfd8bdd17fc575d93883ff089146d65e052f40290edc361"}

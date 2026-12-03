@@ -1,0 +1,172 @@
+{
+  "reference_characters": 370997,
+  "reference_words": 77787,
+  "reference_spaces": 70998,
+  "predicted_spaces": 63544,
+  "exact_lines": 3,
+  "cer": 0.4302271986026841,
+  "wer": 0.8946482059984316,
+  "character_edits": {
+    "space_delete": 6765,
+    "space_replace": 4169,
+    "other_replace": 59041,
+    "nonspace_delete": 71263,
+    "same_family_replace": 14451,
+    "nonspace_insert": 3276,
+    "space_insert": 648
+  },
+  "word_edits": {
+    "replace": 59733,
+    "delete": 8995,
+    "insert": 864
+  },
+  "boundary_counts": {
+    "missing_reference_spaces": 9518,
+    "lines_changed_by_spacing_projection": 5282,
+    "lines_with_exact_glyphs_but_wrong_spacing": 0,
+    "extra_predicted_spaces": 2064
+  },
+  "without_spaces_cer": 0.49431164770549235,
+  "reference_space_projection": {
+    "cer": 0.4120437631571145,
+    "wer": 0.8510290922647743
+  },
+  "same_family_substitution_oracle": {
+    "cer": 0.39127540114879633,
+    "wer": 0.8543458418501806
+  },
+  "top_substitutions": [
+    [
+      "እ",
+      "አ",
+      1156
+    ],
+    [
+      "ሰ",
+      "ለ",
+      441
+    ],
+    [
+      "አ",
+      "እ",
+      423
+    ],
+    [
+      "ባ",
+      "በ",
+      328
+    ],
+    [
+      "ብ",
+      "በ",
+      323
+    ],
+    [
+      "ላ",
+      "ለ",
+      316
+    ],
+    [
+      "ት",
+      "ን",
+      302
+    ],
+    [
+      "ነ",
+      "ን",
+      289
+    ],
+    [
+      "ሰ",
+      "ስ",
+      258
+    ],
+    [
+      "ስ",
+      "ለ",
+      256
+    ],
+    [
+      "ከ",
+      "ስ",
+      251
+    ],
+    [
+      "ሳ",
+      "ላ",
+      250
+    ]
+  ],
+  "top_same_family_substitutions": [
+    [
+      "እ",
+      "አ",
+      1156
+    ],
+    [
+      "አ",
+      "እ",
+      423
+    ],
+    [
+      "ባ",
+      "በ",
+      328
+    ],
+    [
+      "ብ",
+      "በ",
+      323
+    ],
+    [
+      "ላ",
+      "ለ",
+      316
+    ],
+    [
+      "ነ",
+      "ን",
+      289
+    ],
+    [
+      "ሰ",
+      "ስ",
+      258
+    ],
+    [
+      "ስ",
+      "ሰ",
+      244
+    ],
+    [
+      "ይ",
+      "ያ",
+      239
+    ],
+    [
+      "ይ",
+      "የ",
+      234
+    ],
+    [
+      "ሞ",
+      "ም",
+      197
+    ],
+    [
+      "ል",
+      "ለ",
+      193
+    ]
+  ],
+  "lines": 6789,
+  "writers": 82,
+  "checkpoint": "checkpoints/m4-vowel-order-last.pt",
+  "checkpoint_sha256": "9d7f29eee5182f6cadd6af8d2d14636fe1313c820c7e5e5d42ccb33c3165a097",
+  "epoch": 10,
+  "device": "cpu",
+  "torch_version": "2.15.0",
+  "rapidfuzz_version": "3.14.7",
+  "saved_cuda_cer": 0.4302271986026841,
+  "saved_cuda_wer": 0.8946482059984316
+}

@@ -1,0 +1,172 @@
+{
+  "reference_characters": 370997,
+  "reference_words": 77787,
+  "reference_spaces": 70998,
+  "predicted_spaces": 64517,
+  "exact_lines": 10,
+  "cer": 0.3821082111176101,
+  "wer": 0.8401918058287374,
+  "character_edits": {
+    "other_replace": 65013,
+    "same_family_replace": 18411,
+    "space_replace": 4424,
+    "nonspace_delete": 43629,
+    "space_delete": 5619,
+    "nonspace_insert": 3779,
+    "space_insert": 886
+  },
+  "word_edits": {
+    "replace": 56527,
+    "delete": 7788,
+    "insert": 1041
+  },
+  "boundary_counts": {
+    "missing_reference_spaces": 8705,
+    "lines_changed_by_spacing_projection": 4865,
+    "lines_with_exact_glyphs_but_wrong_spacing": 0,
+    "extra_predicted_spaces": 2224
+  },
+  "without_spaces_cer": 0.436958123193744,
+  "reference_space_projection": {
+    "cer": 0.36161208850745424,
+    "wer": 0.7919960918919614
+  },
+  "same_family_substitution_oracle": {
+    "cer": 0.33248247290409355,
+    "wer": 0.7776877884479412
+  },
+  "top_substitutions": [
+    [
+      "እ",
+      "አ",
+      1061
+    ],
+    [
+      "ሰ",
+      "ለ",
+      698
+    ],
+    [
+      "አ",
+      "እ",
+      569
+    ],
+    [
+      "ሳ",
+      "ላ",
+      407
+    ],
+    [
+      "ባ",
+      "በ",
+      402
+    ],
+    [
+      "ወ",
+      "መ",
+      385
+    ],
+    [
+      "ት",
+      "ን",
+      365
+    ],
+    [
+      "ሰ",
+      "ስ",
+      361
+    ],
+    [
+      "ላ",
+      "ለ",
+      340
+    ],
+    [
+      "ስ",
+      "ለ",
+      337
+    ],
+    [
+      "ብ",
+      "በ",
+      322
+    ],
+    [
+      "ከ",
+      "ስ",
+      300
+    ]
+  ],
+  "top_same_family_substitutions": [
+    [
+      "እ",
+      "አ",
+      1061
+    ],
+    [
+      "አ",
+      "እ",
+      569
+    ],
+    [
+      "ባ",
+      "በ",
+      402
+    ],
+    [
+      "ሰ",
+      "ስ",
+      361
+    ],
+    [
+      "ላ",
+      "ለ",
+      340
+    ],
+    [
+      "ብ",
+      "በ",
+      322
+    ],
+    [
+      "ይ",
+      "የ",
+      287
+    ],
+    [
+      "ና",
+      "ን",
+      277
+    ],
+    [
+      "ል",
+      "ለ",
+      277
+    ],
+    [
+      "ነ",
+      "ን",
+      255
+    ],
+    [
+      "ይ",
+      "ያ",
+      246
+    ],
+    [
+      "ድ",
+      "ደ",
+      239
+    ]
+  ],
+  "lines": 6789,
+  "writers": 82,
+  "checkpoint": "checkpoints/m3-baseline-best.pt",
+  "checkpoint_sha256": "b513aa5452963db95e9c0aaa2174d7bfed2c591376809bd2fab125ba580df182",
+  "epoch": 10,
+  "device": "cpu",
+  "torch_version": "2.15.0",
+  "rapidfuzz_version": "3.14.7",
+  "saved_cuda_cer": 0.3821082111176101,
+  "saved_cuda_wer": 0.8401918058287374
+}
